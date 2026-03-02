@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PACERUNIT | Planilhas de Corrida</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #2e1a47;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background-color: white;
+      border-bottom: 3px solid #7b4dff;
+    }
+
+    header h1 {
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      background: linear-gradient(90deg, #5f2bff, #9f7bff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #6a3cff, #a78bfa);
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 18px;
+      opacity: 0.95;
+    }
+
+    .plans {
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .plans h2 {
+      margin-bottom: 40px;
+      font-size: 28px;
+      color: #6a3cff;
+    }
+
+    .plan-box {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 25px;
+      border-radius: 12px;
+      background-color: #f4f0ff;
+      transition: 0.3s;
+      border: 1px solid #e0d7ff;
+    }
+
+    .plan-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(106, 60, 255, 0.2);
+    }
+
+    .plan-box h3 {
+      margin-bottom: 10px;
+      color: #4c1d95;
+    }
+
+    .form-section {
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #6a3cff, #a78bfa);
+      text-align: center;
+      color: white;
+    }
+
+    .form-section h2 {
+      margin-bottom: 30px;
+      font-size: 26px;
+    }
+
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 14px;
+      border-radius: 8px;
+      border: none;
+      font-size: 15px;
+    }
+
+    button {
+      padding: 14px;
+      background-color: white;
+      color: #6a3cff;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #e9ddff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background-color: #4c1d95;
+      color: white;
+      font-size: 14px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>PACERUNIT</h1>
+  </header>
+
+  <section class="hero">
+    <h2>Do Zero à Maratona</h2>
+    <p>
+      Planilhas progressivas estruturadas para transformar iniciantes
+      em corredores preparados para 5KM, 10KM, 21KM e 42KM.
+    </p>
+  </section>
+
+  <section class="plans">
+    <h2>Planos Progressivos</h2>
+
+    <div class="plan-box">
+      <h3>Iniciante – 5KM</h3>
+      <p>Para quem está começando e quer completar sua primeira prova.</p>
+    </div>
+
+    <div class="plan-box">
+      <h3>Intermediário – 10KM</h3>
+      <p>Evolução de volume e intensidade com estrutura semanal.</p>
+    </div>
+
+    <div class="plan-box">
+      <h3>Meia Maratona – 21KM</h3>
+      <p>Foco em resistência, ritmo e constância.</p>
+    </div>
+
+    <div class="plan-box">
+      <h3>Maratona – 42KM</h3>
+      <p>Preparação estratégica para alta performance.</p>
+    </div>
+  </section>
+
+  <section class="form-section">
+    <h2>Receba sua planilha personalizada</h2>
+
+    <form name="cadastro-pacerunit" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="cadastro-pacerunit">
+
+      <input type="text" name="nome" placeholder="Nome completo" required>
+      <input type="number" name="idade" placeholder="Idade" required>
+      <input type="tel" name="telefone" placeholder="Telefone" required>
+      <input type="email" name="email" placeholder="Seu melhor email" required>
+      <textarea name="objetivo" rows="4" placeholder="Qual seu objetivo?" required></textarea>
+
+      <button type="submit">Quero minha planilha</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2026 PACERUNIT - Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
